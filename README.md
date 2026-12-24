@@ -46,7 +46,7 @@ The system combines Large Language Models, Retrieval-Augmented Generation (RAG),
 
 The application follows a modular architecture in which the frontend communicates with FastAPI, and the backend delegates customer requests to specialized AI agents through LangGraph.
 
-![System Architecture](docs/Enterprise%20Multi-Agent%20Support%20Architecture.png)
+![System Architecture](docs/Enterprise%20Multi-Agent%20Support%20Architecture.png.png)
 
 ### Architecture Layers
 
@@ -161,6 +161,8 @@ Each agent has a specific responsibility.
 The system uses RAG to answer company policy questions using relevant documents rather than relying entirely on the LLM's internal knowledge.
 
 ### RAG Pipeline
+
+![Company Policy RAG Pipeline Diagram](docs/Company%20Policy%20RAG%20Pipeline%20Diagram.png)
 
 ```mermaid
 flowchart TD
